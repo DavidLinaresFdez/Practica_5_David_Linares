@@ -10,4 +10,7 @@ FPS finales:
 ~= 16,77 ms
 
 Técnicas usadas:
-- Iluminación: cambios de luces a estáticas, eliminación de lumen
+- Iluminación: cambios de luces a estáticas, eliminación de lumen y uso de Lightmass Importance Volume
+- Resolución de texturas: compresión de texturas mediante LoDBias.
+- Fusión de los modelos de la escena en en Draw Calls para crear pocas estancias sostenibles.
+- LoDs configurados a "LevelArchitecture" y "LargeProp", ScreenSize a nivel 3.
